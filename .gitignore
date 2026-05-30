@@ -1,0 +1,43 @@
+# Build output
+build/
+.build/
+*.o
+*.d
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xccheckout
+*.xcscmblueprint
+
+# Swift Package Manager
+.swiftpm/
+Packages/
+Package.resolved
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+
+# Editor / IDE
+.idea/
+*.swp
+*.swo
+*~
+.vscode/
+
+# Raw screenshots with spaces (clean copies in screenshots/)
+Screenshot*.png
+Screenshot*.jpg
